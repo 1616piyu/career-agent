@@ -21,7 +21,6 @@ https://career-agent-api-l742.onrender.com/docs
 
 ### Production Architecture
 
-```text
 User
  │
  ▼
@@ -83,7 +82,6 @@ Supabase PostgreSQL
 
 Career Agent analyzes the relationship between:
 
-```text
 Resume
    ↓
 Skills & Experience
@@ -106,7 +104,6 @@ Most job seekers use separate tools for different parts of the application proce
 
 Career Agent aims to bring these workflows together:
 
-```text
                     Career Agent
                          │
        ┌─────────────────┼─────────────────┐
