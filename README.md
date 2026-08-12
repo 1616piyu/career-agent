@@ -4,43 +4,17 @@
 
 Career Agent is a full-stack AI-powered career platform designed to help job seekers understand job opportunities, analyze resume compatibility, identify skill gaps, optimize resumes for specific roles, and manage their career applications from one workspace.
 
----
-
-## 🌐 Live Demo
-
-### 🚀 Career Agent
-
-**Frontend:**  
+🌐 **Live Application:**  
 https://career-agent-gilt.vercel.app/
 
-**Backend API:**  
+📦 **GitHub Repository:**  
+https://github.com/1616piyu/career-agent
+
+🚀 **Backend API:**  
 https://career-agent-api-l742.onrender.com/
 
-**Interactive API Documentation:**  
+📚 **API Documentation:**  
 https://career-agent-api-l742.onrender.com/docs
-
-### Production Architecture
-```text
-
-User
- │
- ▼
-Vercel
-React + Vite Frontend
- │
- │ HTTPS / REST API
- ▼
-Render
-FastAPI Backend
- │
- ├── Authentication
- ├── Resume Processing
- ├── ATS Analysis
- ├── Job Intelligence
- └── Career Services
- │
- ▼
-Supabase PostgreSQL
 
 ---
 
@@ -83,6 +57,7 @@ Supabase PostgreSQL
 
 Career Agent analyzes the relationship between:
 
+```text
 Resume
    ↓
 Skills & Experience
@@ -97,33 +72,21 @@ Skill Gaps
    ↓
 Career Recommendations
 
----
+📑 Resume Optimization
 
-## 💡 What Makes Career Agent Different?
+Generate optimized resumes based on a specific job description while preserving the candidate's actual experience and skills.
 
-Most job seekers use separate tools for different parts of the application process.
+✉️ Cover Letter Generation
 
-Career Agent aims to bring these workflows together:
+Create job-specific cover letters based on:
 
-                    Career Agent
-                         │
-       ┌─────────────────┼─────────────────┐
-       │                 │                 │
-       ▼                 ▼                 ▼
-    Resume             Jobs             Profile
-       │                 │                 │
-       └─────────────────┼─────────────────┘
-                         │
-                         ▼
-                 Career Intelligence
-                         │
-              ┌──────────┼──────────┐
-              ▼          ▼          ▼
-          ATS Score   Skill Gaps   Analysis
-              │          │          │
-              └──────────┼──────────┘
-                         ▼
-                 Better Applications
+Candidate profile
+Resume information
+Job description
+Target role
+📊 Application Tracking
+
+Track job applications and maintain application-related information from a centralized workspace.
 
 🏗️ System Architecture
                          ┌──────────────────────────┐
@@ -196,7 +159,6 @@ Deployment
 Vercel — Frontend
 Render — Backend
 Supabase — PostgreSQL
-
 📁 Project Structure
 career-agent/
 │
@@ -242,12 +204,8 @@ career-agent/
 ├── .gitignore
 ├── package.json
 └── README.md
-
-
 🔄 Core Workflow
-
 1. User Authentication
-
 Register / Login
        ↓
 FastAPI Authentication
@@ -255,10 +213,7 @@ FastAPI Authentication
 JWT Access Token
        ↓
 Authenticated Workspace
-
-
 2. Resume Analysis
-
 Resume PDF
     ↓
 PyMuPDF
@@ -270,10 +225,7 @@ Resume Parser
 Structured Resume Data
     ↓
 Database
-
-
 3. Job Analysis
-
 Job Description
        ↓
 Job Analysis
@@ -283,10 +235,7 @@ Required Skills
 Experience Requirements
        ↓
 Role Requirements
-
-
 4. ATS Analysis
-
 Resume + Job Description
           ↓
      ATS Analysis
@@ -300,10 +249,7 @@ Skills  Keywords  Experience
       ATS Score
           ↓
  Recommendations
-
-
 5. Resume Optimization
-
 Original Resume
        +
 Job Description
@@ -313,7 +259,6 @@ Resume Optimization
 Role-Specific Resume
        ↓
 PDF / DOCX Output
-
 🔌 API
 
 The backend exposes REST APIs for:
@@ -499,8 +444,6 @@ to:
                ATS Optimization
                       ↓
              Stronger Application
-
-
 📈 Project Status
 
 Phase 1 — Completed ✅
@@ -527,9 +470,8 @@ Authentication	🟢 Working
 Resume Processing	🟢 Working
 ATS Analysis	🟢 Working
 Production API	🟢 Healthy
-
-
 🔮 Future Improvements
+
 Planned improvements include:
 
 AI-powered job discovery
@@ -560,8 +502,137 @@ https://www.linkedin.com/in/piyush-pratap-singh-22995029/
 If you find this project interesting, consider giving the repository a ⭐.
 
 Repository:
+
 https://github.com/1616piyu/career-agent
 
+📄 License
+
+This project is currently maintained as a personal portfolio and learning project.
+
+
+## 3. I would also add these files
+
+Don't stop at `README.md`. For a serious GitHub portfolio, make the root look like:
+
+```text
+career-agent/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+├── .env.example
+│
+├── backend/
+│   ├── README.md
+│   ├── requirements.txt
+│   └── ...
+│
+└── frontend/
+    ├── README.md
+    ├── package.json
+    └── ...
+backend/README.md
+
+Keep it short:
+
+# Career Agent Backend
+
+FastAPI backend for the Career Agent platform.
+
+## Stack
+
+- Python
+- FastAPI
+- SQLAlchemy
+- PostgreSQL
+- Supabase
+- Alembic
+- JWT Authentication
+- PyMuPDF
+- ReportLab
+- Mistral AI
+
+## Run Locally
+
+```bash
+cd backend
+
+python -m venv venv
+
+Windows:
+
+.\venv\Scripts\activate
+
+Install:
+
+pip install -r requirements.txt
+
+Run:
+
+uvicorn app.main:app --reload
+
+API:
+
+http://127.0.0.1:8000
+
+Swagger:
+
+http://127.0.0.1:8000/docs
+
+
+### `frontend/README.md`
+
+```markdown
+# Career Agent Frontend
+
+React + TypeScript frontend for Career Agent.
+
+## Stack
+
+- React
+- TypeScript
+- Vite
+- Axios
+- React Router
+- Tailwind CSS
+- Lucide React
+
+## Run Locally
+
+```bash
+cd frontend
+npm install
+npm run dev
+
+Create .env:
+
+VITE_API_URL=http://127.0.0.1:8000
+
+Production:
+
+VITE_API_URL=https://career-agent-api-l742.onrender.com
+Build
+npm run build
+Production
+
+https://career-agent-gilt.vercel.app/
+
+
+## 4. Add `.env.example`
+
+This is **very important**.
+
+Create:
+
+```text
+.env.example
+
+with:
+
+DATABASE_URL=
+SECRET_KEY=
+MISTRAL_API_KEY=
+VITE_API_URL=
 
 ---
 
@@ -618,7 +689,6 @@ git push origin feature/job-matching
 
 Open a Pull Request on GitHub.
 
-
 🌟 Contributors
 
 Thanks to everyone who contributes to Career Agent!
@@ -626,4 +696,40 @@ Thanks to everyone who contributes to Career Agent!
 <!-- Contributors will be added here as the project grows. --> <a href="https://github.com/1616piyu/career-agent/graphs/contributors"> <img src="https://contrib.rocks/image?repo=1616piyu/career-agent" /> </a>
 
 Want to contribute?
+
 👉 Open an issue or submit a pull request.
+
+🗺️ Roadmap
+Phase 1 — Foundation ✅
+ Authentication
+ User profiles
+ Resume management
+ Resume parsing
+ ATS scoring
+ Job management
+ Job analysis
+ Resume optimization
+ Cover letter generation
+ Application management
+ PostgreSQL database
+ Production API
+ Production frontend
+ Vercel deployment
+ Render deployment
+Phase 2 — Intelligence 🚧
+ AI job discovery
+ Intelligent job matching
+ Advanced skill-gap analysis
+ Personalized career roadmap
+ Improved recommendations
+ Interview preparation
+ Application analytics
+ Agentic AI workflows
+ Advanced automation
+Phase 3 — Scale 🔮
+ Advanced personalization
+ Multi-agent career workflows
+ Better observability
+ Automated testing pipeline
+ Performance optimization
+ Community-driven integrations
