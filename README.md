@@ -20,6 +20,7 @@ https://career-agent-api-l742.onrender.com/
 https://career-agent-api-l742.onrender.com/docs
 
 ### Production Architecture
+```text
 
 User
  │
